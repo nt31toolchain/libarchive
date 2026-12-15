@@ -1170,7 +1170,7 @@ static int
 set_timefilter_find_data(struct archive_match *a, int timetype,
     const FILETIME* ftLastWriteTime, const FILETIME* ftCreationTime)
 {
-	time_t ctime_sec, mtime_sec;
+	int64_t ctime_sec, mtime_sec;
 	uint32_t ctime_ns, mtime_ns;
 
 	__archive_ntfs_to_unix(__archive_FILETIME_to_ntfs(ftLastWriteTime), &mtime_sec, &mtime_ns);
